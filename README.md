@@ -2,7 +2,7 @@
 
 I am **Ivan Savchenko** (aka **Aiving**), a software developer from Kazakhstan.
 
-My main system is $\color{#1793d1}\large{\text{Arch Linux}}$ with $\color{#2de0d4}\large{\text{Hy\color{#2de0e0}p\color{2dd7e0}r\color{#2dcee0}l\color{#2dc5e0}a\color{#2db3e0}n\color{#2da4e0}d}}$ as the window manager.
+My main system is $\color{#1793d1}\large{\text{Arch Linux}}$ with $\color{#2de0d4}\large{\text{n\color{#2de0e0}i\color{2dd7e0}r\color{#2dcee0}i\color{#2dc5e0}}}$ as the window manager.
 
 My favourite language is $\color{#c96a40}\large{\text{Rust}}$. And, as I'm sure you've already guessed, my favorite color is $\color{#6bcf79}\large{\text{light green}}$.
 
